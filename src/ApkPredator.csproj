@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>APK Predator</AssemblyName>
+    <RootNamespace>ApkPredatorGui</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <!-- Program.cs 自带 [assembly:*] 特性，关闭自动生成避免重复定义 -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- IconGen.cs 是独立的小工具（生成 app.ico），不参与主程序编译 -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 与 Program.cs 中的资源名保持一致：apkeep.exe / adb.exe / AdbWinApi.dll / AdbWinUsbApi.dll -->
+    <EmbeddedResource Include="apkeep.exe" LogicalName="apkeep.exe" />
+    <EmbeddedResource Include="adb.exe" LogicalName="adb.exe" />
+    <EmbeddedResource Include="AdbWinApi.dll" LogicalName="AdbWinApi.dll" />
+    <EmbeddedResource Include="AdbWinUsbApi.dll" LogicalName="AdbWinUsbApi.dll" />
+    <None Include="app.ico" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+src/bin/
+src/obj/
+.vs/
+runtimes/
+*.user
+*.zip
