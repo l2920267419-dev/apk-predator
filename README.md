@@ -248,6 +248,18 @@ Self-test: `"APK Predator.exe" --selftest` extracts apkeep, prints `apkeep <vers
 
 ---
 
+## License / 开源许可
+
+原创 APK Predator 源代码采用 **MIT License**，详见 [LICENSE](LICENSE)。
+
+The original APK Predator source code is licensed under the **MIT License**. See [LICENSE](LICENSE).
+
+第三方组件、运行时、工具和安装器（包括 apkeep、Android platform-tools、ApkStart、Qt、Android system images、应用宝安装器及各模拟器）不适用 MIT License，仍受各自上游许可证或服务条款约束，详见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+Third-party components, runtimes, tools and installers are **not** covered by the MIT License and remain subject to their respective upstream terms. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+---
+
 ## Third-Party Components / 第三方组件
 
 - [apkeep](https://github.com/EFForg/apkeep) — APK download core, MIT.
